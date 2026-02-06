@@ -1,13 +1,13 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Hero } from "@/components/Hero";
-import { Philosophy } from "@/components/Philosophy";
-import { History } from "@/components/History";
-import { Services } from "@/components/Services";
-import { Safety } from "@/components/Safety";
-import { Footer } from "@/components/Footer";
-import { StickyRuler } from "@/components/StickyRuler";
+import { HeroSection } from "@/components/ui/HeroSection";
+import { PhilosophySection } from "@/components/ui/PhilosophySection";
+import { HistorySection } from "@/components/ui/HistorySection";
+import { ServicesSection } from "@/components/ui/ServicesSection";
+import { SafetySection } from "@/components/ui/SafetySection";
+import { FooterSection } from "@/components/ui/FooterSection";
+import { StickyRulerNav } from "@/components/ui/StickyRulerNav";
 
 export default function Page() {
   const [loading, setLoading] = useState(true);
@@ -34,15 +34,15 @@ export default function Page() {
 
   return (
     <main className="w-full bg-[#E8EDF2] min-h-screen text-[#2D3E50] selection:bg-[#F97316] selection:text-white">
-      <StickyRuler />
+      <StickyRulerNav />
 
       {/* Sections scroll normally, with Hero having a fixed 3D background */}
-      <Hero />
-      <History />
-      <Philosophy />
-      <Services />
-      <Safety />
-      <Footer />
+      <HeroSection />
+      <HistorySection />
+      <PhilosophySection />
+      <ServicesSection />
+      <SafetySection />
+      <FooterSection />
 
       {/* Mobile Contact Button (Fixed) */}
       <div className="fixed bottom-0 w-full z-[100] md:hidden">
