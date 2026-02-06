@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BASE合同会社 | 揚重・荷揚げのプロフェッショナル</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Zen Kaku Gothic New', sans-serif;
+        background-color: #0A192F;
+        color: #F8FAFC;
+        overflow-x: hidden;
+      }
+      .font-oswald {
+        font-family: 'Oswald', sans-serif;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      /* Blueprint grid pattern */
+      .bg-blueprint {
+        background-size: 50px 50px;
+        background-image: 
+          linear-gradient(to right, rgba(249, 115, 22, 0.05) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(249, 115, 22, 0.05) 1px, transparent 1px);
+      }
+      .stroke-text-orange {
+        -webkit-text-stroke: 1px rgba(249, 115, 22, 0.5);
+        color: transparent;
+      }
+      .stroke-text-white {
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+        color: transparent;
+      }
+      /* Smooth stacking */
+      .section-stack {
+        position: sticky;
+        top: 0;
+        min-height: 100vh;
+        box-shadow: 0 -10px 50px rgba(0,0,0,0.5);
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'base-navy': '#0A192F',
+              'base-navy-light': '#112240',
+              'base-orange': '#F97316',
+              'base-orange-dark': '#C2410C',
+              'base-white': '#E2E8F0',
+            },
+            animation: {
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'slide-up': 'slideUp 0.8s ease-out forwards',
+              'draw': 'draw 2s ease-out forwards',
+            },
+            keyframes: {
+              slideUp: {
+                '0%': { transform: 'translateY(100px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              draw: {
+                '0%': { strokeDasharray: '1000', strokeDashoffset: '1000' },
+                '100%': { strokeDashoffset: '0' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.3",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "three": "https://esm.sh/three@0.160.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
