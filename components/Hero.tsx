@@ -295,7 +295,7 @@ export const Hero: React.FC = () => {
               className="mt-12 max-w-2xl border-l-4 border-[#F97316] pl-8 bg-[#1E2D3D]/5 p-6  rounded-r-lg transition-all duration-700 ease-out"
               style={{
                 opacity: progress > 0.3 ? 1 : 0,
-                transform: `translateY(${50 * (1 - Math.min(progress * 1.5, 1))}px)`
+                transform: `translateY(${50 * (1 - Math.min(progress * 1.5, 1))}px)`,
                 textShadow: '0 2px 8px rgba(0,0,0,0.8)'
               }}
             >
